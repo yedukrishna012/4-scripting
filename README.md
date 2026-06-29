@@ -20,13 +20,13 @@ chmod +x hello.sh
 ### Run the Bash script
 
 ```bash
-./hello.sh Gojo
+./hello.sh <Name>
 ```
 
 Example Output:
 
 ```
-Hello Gojo, right now the time is Wed Jun 25 10:30:15 IST 2026
+Hello <Name>, right now the time is Wed Jun 25 10:30:15 IST 2026
 ```
 
 ---
@@ -40,11 +40,11 @@ Python is an **interpreted** language. The Python interpreter executes the scrip
 ### Run the Python script
 
 ```bash
-python3 hello.py Gojo
+python3 hello.py <Name>
 ```
 
 Example Output:
 
 ```
-Hello Gojo, right now the time is 2026-06-25 10:30:15.123456+05:30
+Hello <Name> right now the time is 2026-06-25 10:30:15.123456+05:30
 ```
